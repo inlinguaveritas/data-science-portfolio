@@ -147,8 +147,8 @@
 
 | Область | Инструменты |
 |---|---|
-| NLP | spaCy (`ru_core_news_lg`, `en_core_web_sm`), sentence-transformers, transformers (NLI zero-shot: bge-m3, mDeBERTa, RuBERT), langdetect, deep-translator, NLTK, gensim (LDA) |
-| Снижение размерности и кластеризация | UMAP, HDBSCAN, scikit-learn |
+| NLP | spaCy (`ru_core_news_lg`, `en_core_web_sm`): лемматизация и разбор зависимостей; sentence-transformers; transformers: zero-shot NLI (bge-m3, mDeBERTa, RuBERT) и сентимент; langdetect, deep-translator, NLTK; TF-IDF; gensim и scikit-learn (LDA с подбором числа тем по когерентности), WordCloud |
+| Снижение размерности и кластеризация | UMAP; HDBSCAN - бейзлайн, итеративный и иерархический; KMeans; семантические оси по кластерам-якорям |
 | Статистика | точный тест Фишера, поправка Холма, интервалы Уилсона, каппа Коэна и Флейсса, AC1 Гвета, F1 |
 | Визуализация | Plotly (sankey, icicle, sunburst, тепловые карты), seaborn, pyLDAvis |
 | Инженерия | PyTorch (CUDA, fp16), pandas, nbformat, Quarto, регулярные выражения для широкого поиска |
